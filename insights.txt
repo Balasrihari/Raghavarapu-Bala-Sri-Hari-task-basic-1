@@ -1,0 +1,11 @@
+Source: Synthetic practice data
+Days: 365 (2025-01-01 to 2025-12-31)
+Average temperature: 27.98 °C
+Warmest daily mean: 36.4 °C on 2025-05-07
+Coolest daily mean: 18.6 °C on 2025-10-27
+Average humidity: 64.11%
+Total observed precipitation: 1448.1 mm (364/365 days reported)
+Wettest observed day: 49.2 mm on 2025-06-15
+Month with most recorded precipitation: September
+Rainy days (>= 1 mm): 106 of 364 reported days
+Temperature-humidity correlation: -0.19
