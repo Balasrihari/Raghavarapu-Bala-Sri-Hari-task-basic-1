@@ -35,13 +35,3 @@ See [insights](outputs/insights.txt), [summary statistics](outputs/summary_stati
 
 ![Temperature trend](outputs/01_temperature_trend.png)
 ![Monthly precipitation](outputs/04_monthly_precipitation.png)
-
-## Submission checklist
-- [ ] Download real data and rerun all cells if real data is expected.
-- [ ] Read the findings; write your own interpretation of the main patterns.
-- [ ] Create a public GitHub repository named `daily-weather-analysis`.
-- [ ] Upload notebook, data, outputs, download script, requirements and README.
-- [ ] Verify the notebook and images are visible on GitHub and submit the repository URL.
-
-## Limitations
-Missing precipitation may understate totals. Correlations are descriptive, not causal. One year is insufficient for long-term climate conclusions. A machine learning model is not needed for the stated EDA objective.
